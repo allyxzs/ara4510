@@ -1,0 +1,33 @@
+{
+ "n": 4510,
+ "name": "Cards & Decks Planner",
+ "function": "Local cards & decks planner with goals, tasks, deadlines and on-device reminders",
+ "palette": "#3fb950",
+ "layout": "dial",
+ "port": 45100,
+ "defaults": [
+  24.0,
+  6.0,
+  1.0,
+  8.0
+ ],
+ "result": [
+  18.0,
+  2.25,
+  14.0,
+  25.0
+ ],
+ "inputs": [
+  "Planned card sessions",
+  "Already done",
+  "Done per week",
+  "Weeks in the plan"
+ ],
+ "outputs": [
+  "Still to do",
+  "Needed per week",
+  "Projected by the deadline",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"28\" y=\"34\" width=\"52\" height=\"72\" rx=\"8\" transform=\"rotate(-12 54 70)\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"6\"/><rect x=\"46\" y=\"20\" width=\"52\" height=\"72\" rx=\"8\" transform=\"rotate(10 72 56)\" fill=\"#3fb950\" opacity=\".28\" stroke=\"#3fb950\" stroke-width=\"6\"/><path d=\"M72 38 l6 12 13 2 -9 9 2 13 -12 -6 -12 6 2 -13 -9 -9 13 -2 Z\" fill=\"#3fb950\"/></svg>"
+}
